@@ -96,8 +96,8 @@ object FactoryPlayer {
 
   def getInt(rangI: Int, rangF: Int): Int = {
     val rand = new scala.util.Random
-    rand.between(rangI, rangF)
-
+    val randomValue = rangI + rand.nextInt(rangF - rangI)
+    randomValue
   }
 
   def createTeams(): ArrayBuffer[(Team)] = {
